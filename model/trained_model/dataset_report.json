@@ -1,0 +1,47 @@
+{
+  "duplicate_report": {
+    "exact_duplicate_groups": 185,
+    "exact_duplicate_exclusions": 208,
+    "cross_class_duplicate_groups": 1,
+    "representative_images": 11749
+  },
+  "original_training_distribution": {
+    "labtop": 978,
+    "bird": 1057,
+    "cellphone": 833,
+    "carpet": 1024,
+    "206": 991,
+    "sheap": 405,
+    "fish": 440,
+    "perfume": 626,
+    "cat": 545,
+    "dog": 974,
+    "horse": 351
+  },
+  "generated_per_class": {
+    "206": 66,
+    "bird": 0,
+    "carpet": 33,
+    "cat": 512,
+    "cellphone": 224,
+    "dog": 83,
+    "fish": 617,
+    "horse": 706,
+    "labtop": 79,
+    "perfume": 431,
+    "sheap": 652
+  },
+  "final_training_distribution": {
+    "cellphone": 1057,
+    "perfume": 1057,
+    "206": 1057,
+    "cat": 1057,
+    "sheap": 1057,
+    "labtop": 1057,
+    "horse": 1057,
+    "dog": 1057,
+    "fish": 1057,
+    "bird": 1057,
+    "carpet": 1057
+  }
+}

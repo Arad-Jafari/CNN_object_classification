@@ -1,0 +1,35 @@
+{
+  "image_width": 64,
+  "image_height": 64,
+  "number_of_channels": 3,
+  "color_channel_order": "BGR",
+  "normalization": "divide_by_255",
+  "number_of_classes": 11,
+  "class_names": [
+    "206",
+    "bird",
+    "carpet",
+    "cat",
+    "cellphone",
+    "dog",
+    "fish",
+    "horse",
+    "labtop",
+    "perfume",
+    "sheap"
+  ],
+  "display_names": {
+    "206": "Peugeot 206",
+    "bird": "Bird",
+    "carpet": "Carpet",
+    "cat": "Cat",
+    "cellphone": "Cellphone",
+    "dog": "Dog",
+    "fish": "Fish",
+    "horse": "Horse",
+    "labtop": "Laptop",
+    "perfume": "Perfume",
+    "sheap": "Sheep"
+  },
+  "model_version": "1.0"
+}

@@ -1,0 +1,28 @@
+{
+  "classes": [
+    "206",
+    "bird",
+    "carpet",
+    "cat",
+    "cellphone",
+    "dog",
+    "fish",
+    "horse",
+    "labtop",
+    "perfume",
+    "sheap"
+  ],
+  "display_names": {
+    "206": "Peugeot 206",
+    "bird": "Bird",
+    "carpet": "Carpet",
+    "cat": "Cat",
+    "cellphone": "Cellphone",
+    "dog": "Dog",
+    "fish": "Fish",
+    "horse": "Horse",
+    "labtop": "Laptop",
+    "perfume": "Perfume",
+    "sheap": "Sheep"
+  }
+}
